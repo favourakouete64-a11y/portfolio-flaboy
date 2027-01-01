@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FLABOY | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">FLA<span>BOY.</span></a>
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#about">À propos</a>
+    <a href="#skills">Passions</a>
+    <a href="#projects">Projets</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <p class="tag">BIENVENUE SUR MON PORTFOLIO</p>
+  <h1>Salut, moi c'est <span>Flaboy</span>.</h1>
+  <h2>Créateur de contenu</h2>
+  <p>Passionné d'informatique, de jeux vidéo et de création de sites web.</p>
+  <a class="btn" href="#about">Découvrir mon univers</a>
+</section>
+
+<section id="about">
+  <h2>À propos de <span>moi</span></h2>
+  <p>Je suis Flaboy, un créateur de contenu curieux et passionné par le monde numérique. J'aime apprendre, créer et explorer de nouvelles technologies.</p>
+</section>
+
+<section id="skills">
+  <h2>Mes <span>passions</span></h2>
+  <div class="cards">
+    <article>
+      <h3>Informatique</h3>
+      <p>La technologie et le monde numérique.</p>
+    </article>
+    <article>
+      <h3>Jeux vidéo</h3>
+      <p>Le gaming, les aventures et les défis.</p>
+    </article>
+    <article>
+      <h3>Création web</h3>
+      <p>Créer des sites avec HTML et CSS.</p>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Mes <span>projets</span></h2>
+  <div class="project">
+    <h3>Mon portfolio personnel</h3>
+    <p>Un site web créé avec HTML, CSS et GitHub Pages.</p>
+  </div>
+</section>
+
+<footer>
+  <h2>FLABOY<span>.</span></h2>
+  <p>Merci d'avoir visité mon portfolio !</p>
+  <p>© 2027 Flaboy - Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
